@@ -1,0 +1,18 @@
+.custom-input-field .MuiOutlinedInput-root {
+  border-radius: 10px;
+  background-color: #FFFFFF;
+  transition: all 0.25s ease;
+}
+
+.custom-input-field .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #2E8B8B;
+}
+
+.custom-input-field .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #1B5E5C;
+  box-shadow: 0 0 0 3px rgba(27, 94, 92, 0.1);
+}
+
+.custom-input-field .MuiInputLabel-root.Mui-focused {
+  color: #1B5E5C;
+}

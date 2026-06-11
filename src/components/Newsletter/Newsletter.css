@@ -1,0 +1,146 @@
+.newsletter-section {
+  padding: 100px 0;
+  background: #FFFFFF;
+}
+
+.newsletter-wrapper {
+  background: linear-gradient(135deg, #1B5E5C 0%, #2E8B8B 100%);
+  padding: 60px 48px;
+  border-radius: 20px;
+  text-align: center;
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 60px -15px rgba(27, 94, 92, 0.25);
+}
+
+.newsletter-wrapper::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.newsletter-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  z-index: 1;
+  color: #FFFFFF;
+}
+
+.newsletter-subtitle {
+  font-size: 1rem;
+  margin-bottom: 32px;
+  opacity: 0.9;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  z-index: 1;
+  color: #FFFFFF;
+}
+
+.newsletter-success {
+  max-width: 400px;
+  margin: 0 auto 24px;
+  border-radius: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+.newsletter-form {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.newsletter-input-group {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  max-width: 520px;
+  width: 100%;
+}
+
+.newsletter-input-group .custom-input-field {
+  flex: 1;
+}
+
+.newsletter-input-group .custom-input-field .MuiOutlinedInput-root {
+  background: #FFFFFF;
+  border-radius: 12px;
+}
+
+.newsletter-input-group .custom-input-field .MuiOutlinedInput-root .MuiOutlinedInput-notchedOutline {
+  border-color: #B0D4D1;
+  border-width: 2px;
+}
+
+.newsletter-input-group .custom-input-field .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #7BB7B5;
+}
+
+.newsletter-input-group .custom-input-field .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #1B5E5C;
+  box-shadow: 0 0 0 3px rgba(27, 94, 92, 0.15);
+}
+
+.newsletter-input-group .custom-input-field .MuiInputLabel-root {
+  color: #4A5568;
+}
+
+.newsletter-input-group .custom-input-field .MuiInputLabel-root.Mui-focused {
+  color: #1B5E5C;
+}
+
+.newsletter-input-group .custom-input-field .MuiInputBase-input {
+  color: #1A202C;
+  padding: 14px 16px;
+}
+
+.newsletter-input-group .custom-button {
+  height: 48px;
+  min-width: 130px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.15);
+}
+
+.newsletter-input-group .custom-button.MuiButton-containedPrimary {
+  background: #FFFFFF;
+  color: #1B5E5C;
+}
+
+.newsletter-input-group .custom-button.MuiButton-containedPrimary:hover {
+  background: #F0FDF4;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -4px rgba(0, 0, 0, 0.2);
+}
+
+.newsletter-input-group .custom-input-field .MuiFormHelperText-root {
+  color: #FED7D7;
+  margin-left: 4px;
+}
+
+@media (max-width: 600px) {
+  .newsletter-wrapper {
+    padding: 40px 24px;
+  }
+  .newsletter-input-group {
+    flex-direction: column;
+  }
+  .newsletter-input-group .custom-button {
+    width: 100%;
+    min-width: unset;
+  }
+}

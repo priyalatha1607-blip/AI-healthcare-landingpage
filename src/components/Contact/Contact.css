@@ -1,0 +1,48 @@
+.contact-section {
+  padding: 120px 0 100px;
+  background: #F4F8F9;
+}
+
+.contact-form-wrapper {
+  margin-top: 40px;
+  background: #FFFFFF;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px -6px rgba(0, 0, 0, 0.06);
+}
+
+.contact-success {
+  margin-bottom: 24px;
+  border-radius: 12px;
+}
+
+.contact-submit {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.contact-radio-label {
+  color: #4A5568;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.contact-radio-group {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 8px;
+}
+
+.contact-radio.MuiRadio-colorPrimary {
+  color: #1B5E5C;
+}
+
+@media (max-width: 600px) {
+  .contact-form-wrapper {
+    padding: 24px;
+  }
+}

@@ -1,0 +1,69 @@
+.doctor-card {
+  padding: 0;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.doctor-image-wrapper {
+  position: relative;
+  height: 320px;
+  overflow: hidden;
+}
+
+.doctor-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: auto;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.doctor-card:hover .doctor-image {
+  transform: scale(1.05);
+}
+
+.doctor-status {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.doctor-status.status-available {
+  background-color: #C6F6D5;
+  color: #22543D;
+}
+
+.doctor-status.status-busy {
+  background-color: #FED7D7;
+  color: #742A2A;
+}
+
+.doctor-info {
+  padding: 20px 24px 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.doctor-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1B5E5C;
+  margin-bottom: 6px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.doctor-specialization {
+  color: #2E8B8B;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.doctor-experience {
+  color: #718096;
+  font-size: 0.85rem;
+}

@@ -1,0 +1,48 @@
+.faq-section {
+  padding: 120px 0 100px;
+  background: #FFFFFF;
+}
+
+.faq-list {
+  margin-top: 40px;
+}
+
+.faq-accordion {
+  margin-bottom: 16px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px -2px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(27, 94, 92, 0.06);
+  background: #FFFFFF;
+}
+
+.faq-accordion.Mui-expanded {
+  box-shadow: 0 8px 24px -4px rgba(27, 94, 92, 0.1);
+  border-color: rgba(27, 94, 92, 0.15);
+}
+
+.faq-summary {
+  padding: 20px 24px;
+  min-height: 64px;
+}
+
+.faq-question {
+  font-weight: 600;
+  color: #1B5E5C;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.faq-icon {
+  color: #1B5E5C;
+}
+
+.faq-details {
+  padding: 0 24px 24px;
+}
+
+.faq-answer {
+  color: #4A5568;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
